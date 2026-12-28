@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Henri 👋
 
-<!--
-**szabo-henri/szabo-henri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High school student in France. I like building things where code meets the real world.
 
-Here are some ideas to get you started:
+What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python · computer vision · voice interfaces · local AI
+
+Projects
+
+<img src="https://kinophos.com/images/icone-512.png" width="20" alt=""> Artimir (team of four) · a museum kiosk that lets you talk with artworks. I build its software.
+🏆 French Engineering Science Olympiad 2026: 1st regional prize (Versailles), 2nd national prize (Première category) · kinophos.com
+
+Face mapping · experiments in Python.
+
+Lycéen, j'aime créer des projets où le code rencontre le monde réel.
