@@ -1,16 +1,18 @@
-Hi, I'm Henri 👋
+<img src="https://kinophos.com/images/artimir-large.jpg" alt="Artimir, first prototype" width="100%">
 
-High school student in France. I like building things where code meets the real world.
+# Henri
 
-What I work with
+Engineering student (STI2D, France). Linux, local AI, cybersecurity and DIY builds mixing code, electronics and mechanics.
 
-Python · computer vision · voice interfaces · local AI
+![Linux](https://img.shields.io/badge/Linux-222?logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-222?logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-222?logo=arduino&logoColor=white)
+![Local AI](https://img.shields.io/badge/Local_AI-222)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-222)
 
-Projects
+## Artimir
 
-<img src="https://kinophos.com/images/icone-512.png" width="20" alt=""> Artimir (team of four) · a museum kiosk that lets you talk with artworks. I build its software.
-🏆 French Engineering Science Olympiad 2026: 1st regional prize (Versailles), 2nd national prize (Première category) · kinophos.com
+A museum kiosk you can talk to: ask a painting a question and it answers. I build the software, in a team of four.
+2nd national prize, French engineering science olympiad 2026 (Première category).
 
-Face mapping · experiments in Python.
-
-Lycéen, j'aime créer des projets où le code rencontre le monde réel.
+[kinophos.com](https://kinophos.com)
